@@ -1,0 +1,29 @@
+# Verified against the current development environment where possible.
+# Python: 3.13.5
+fastapi==0.128.2
+uvicorn==0.48.0
+pydantic==2.13.4
+pydantic-settings==2.14.1
+python-multipart==0.0.29
+numpy==2.4.3
+opencv-python==4.13.0.92
+Pillow==12.1.1
+scikit-learn==1.8.0
+torch==2.10.0
+transformers>=4.50,<6
+mlflow>=3.0,<4
+gymnasium>=1.1,<2
+
+
+# fastapi
+# uvicorn[standard]
+# python-multipart
+# pydantic>=2
+# pydantic-settings
+# numpy
+# opencv-python-headless
+# pillow
+# torch
+# transformers
+# joblib
+# scikit-learn   # pin to the version you trained the model with

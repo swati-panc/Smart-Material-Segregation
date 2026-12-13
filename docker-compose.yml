@@ -1,0 +1,16 @@
+
+services:
+  smart-material-segregation:
+    build: .
+    container_name: smart-material-segregation
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    environment:
+      HF_HOME: /app/.cache/huggingface
+    volumes:
+      - hf_cache:/app/.cache/huggingface
+      - ./data:/app/data
+
+volumes:
+  hf_cache:

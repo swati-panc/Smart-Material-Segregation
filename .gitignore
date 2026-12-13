@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.venv/
+models/*.bin
+models/*.safetensors
+data/raw/*
+data/processed/*.csv
+data/evaluation/*
+data/*.db
+evaluation/*.csv
+mlruns/
+.vscode/
+.idea/

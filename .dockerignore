@@ -1,0 +1,14 @@
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.git/
+.env
+.pytest_cache/
+.mypy_cache/
+*.log
+
+data/raw/
+data/garbage_classification/
+data/real_world/
